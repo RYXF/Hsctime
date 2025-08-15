@@ -1,0 +1,26 @@
+Package: Hsctime
+Title: Hepatic stellate cell time tool
+Version: 0.9
+Authors@R: 
+    person("Xiaofeng", "Yang", , "Youngxf02@163.com", role = c("aut", "cre"))
+Description: This package is designed to facilitate the rapid evaluation of global
+    pathway activity dynamics during the activation process of hepatic stellate cells, by 
+    integrating pseudotime trajectory analysis tools.
+License: GPL-3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+biocViews:
+Imports: 
+    BiocParallel,
+    dplyr,
+    ggplot2,
+    Matrix,
+    monocle3,
+    Seurat,
+    SummarizedExperiment,
+    tidyr,
+    tidyselect,
+    UCell,
+    methods,
+    utils

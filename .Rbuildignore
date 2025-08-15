@@ -1,0 +1,6 @@
+^Hsctime\.Rproj$
+^\.Rproj\.user$
+^_quarto\.yml$
+^\.quarto\.yml$
+^vignettes/.*\.qmd$
+^.*\.qmd$
