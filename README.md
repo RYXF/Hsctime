@@ -23,7 +23,7 @@ Install via remotes (or devtools):
 
 ```
 # install.packages("remotes")
-remotes::install_github("YOUR_GITHUB_ID/Hsctime")
+remotes::install_github("RYXF/Hsctime")
 ```
 ##⭐Example Workflow
 ```
